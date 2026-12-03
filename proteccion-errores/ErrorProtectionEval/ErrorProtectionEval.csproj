@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>ErrorProtectionEval</RootNamespace>
+    <UserSecretsId>error-protection-eval-iso25023</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.*" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.*">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <!-- Paquete oficial "PdfPig" (namespace UglyToad.PdfPig) -->
+    <PackageReference Include="PdfPig" Version="0.1.*" />
+    <PackageReference Include="DocumentFormat.OpenXml" Version="3.1.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="evaluaciones.db*" />
+    <Content Remove="evaluaciones.db*" />
+  </ItemGroup>
+
+</Project>
